@@ -66,13 +66,3 @@ CEO @ **[RelyCare](https://relycare.app)** — shipping AI to speech therapy cli
 
 - 🎓 **Google Developer Groups** — Tech Lead, Minya National University
 
-<details>
-<summary>Random Facts</summary>
-
-- Funded a healthcare AI startup by running a web agency first
-- Built an indie game studio to 14k followers, then exited
-- Coding since age 12
-- Ranked 1st in a ~580 person CS cohort while shipping production software to real clinics
-- Love road cycling & piano
-
-</details>
