@@ -1,10 +1,12 @@
-# Hey, I'm Adham 👋
+# Hey, I'm Adham Yasser 👋
 
 📍 **Egypt → UAE → South Africa → US** | **Solo Founder**
 
-📖 **[Personal Site](https://adhamy.com)**
+📖 **[Adham Yasser — projects and writing](https://adhamy.com/)**
 
-CEO @ **[RelyCare](https://relycare.app)** — shipping AI to speech therapy clinics in South Africa.
+I’m a software developer from Minya, Egypt. I built [NanoNet](https://github.com/4dhxm/numpy-autograd) to understand automatic differentiation and [an Arduino MIDI interface](https://adhamy.com/writing/notes/keyboard) to connect my Yamaha keyboard to my computer.
+
+Founder & CEO of **[RelyCare](https://relycare.app)**. I build software that helps speech therapists document sessions and follow patient progress. [How RelyCare started](https://adhamy.com/writing/notes/relycare).
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
